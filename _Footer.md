@@ -7,3 +7,7 @@
 * [Pourquoi ce nom ?](Origine)
 * [Confidentialité](Confidentialité)
 * [Historique des mises à jours](Historique)
+
+
+
+_Développée pour un usage pédagogique par Anthony ROY (enseignant de technologie), avec l’aide de Claude IA._
