@@ -7,7 +7,3 @@
 * [Pourquoi ce nom ?](Origine)
 * [Confidentialité](Confidentialité)
 * [Historique des mises à jours](Historique)
-
-[TOC]
-
-[[_TOC_]]
