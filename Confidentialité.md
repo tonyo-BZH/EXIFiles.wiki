@@ -1,1 +1,12 @@
-à venir...
+
+* Vos fichiers ne sont jamais envoyés sur Internet.
+
+* Tout est traité localement dans le navigateur.
+
+* Seuls les fonds de carte sont téléchargés, et leurs serveurs reçoivent la zone affichée.
+
+* Les polices, feuilles de style et bibliothèques sont intégrées au fichier (aucune dépendance à des fichiers distants).
+
+* Les préférences de thème et de police ne sont pas enregistrées ni dans l'ordinateur, ni en ligne.
+
+* Lors de la recherche de mise à jour, le serveur distant de Github connait votre adresse IP.
