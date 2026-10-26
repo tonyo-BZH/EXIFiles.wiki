@@ -1,7 +1,18 @@
-EXIFiles Wiki
+# EXIFiles Wiki
 
 
 
-EXIFiles est un fichier HTML unique qui fonctionne dans votre navigateur :
-pas d’installation, pas de serveur, pas de compte.
+EXIFiles est un fichier HTML unique qui fonctionne en local dans votre navigateur :
+Pas d’installation, pas de serveur, pas de compte.
 Déposez des fichiers ou un dossier entier : EXIFiles liste leurs métadonnées et montre où ils ont été pris.
+
+Un simple navigateur suffit pour utiliser cette application, qui n'est qu'une simple page web en HTML et JS.
+
+
+
+## Prérequis :
+
+* Un navigateur récent (Chrome, Edge, Firefox ou Safari).
+* Internet n’est nécessaire que pour les fonds de carte et les liens « Ouvrir dans… ».
+* Les miniatures des photos HEIC ne s’affichent que dans Safari, mais leurs métadonnées restent lisibles dans tous les navigateurs.
+
