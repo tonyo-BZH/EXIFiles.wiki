@@ -9,6 +9,7 @@ Version 1.1 :
 Version 1.0 : 
 26/10/2026
 * Version mise en ligne sur Github et SourceForge
+* Ajout de l'export du parcours en GPX
 
 ***
 
@@ -21,12 +22,13 @@ Version 0.9 :
 Version 0.8 : 
 08/10/2026
 * Ajout du choix du thème : sombre/clair
+* Ajout du choix de la carte intégrée à la page web : Plan (Esri), Satellite (Esri), Plan (IGN France), Photographies aériennes (IGN France), Relief (Open TopoMap), OpenStreetMap.
 
 ***
 
 Version 0.7 :
 02/10/2026
-* Ajout de l'export du parcours en JPG et PDF
+* Ajout de l'export de la géolocalisation et du parcours en JPG et PDF, avec génération d'une légende.
 
 ***
 
@@ -45,6 +47,7 @@ Version 0.5 :
 Version 0.4 :
 18/09/2026
 * Ajout du choix de la police de caractère : Comic sans MS / Dys
+* Export des métadonnées en JSON et CSV
 
 ***
 
