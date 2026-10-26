@@ -10,4 +10,4 @@
 
 
 
-_Développée pour un usage pédagogique par Anthony ROY (enseignant de technologie), avec l’aide de Claude IA._
+_Développée pour un usage pédagogique par Anthony ROY (enseignant de technologie), avec l’aide de Claude IA compte free.
