@@ -1,6 +1,6 @@
 Historique des mises à jour :
 
-Version 1.1 : 
+Version 1.1 :
 ??/10/2026
 * Ajout de la vérification de disponibilité de mise à jour en ligne
 
