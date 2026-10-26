@@ -32,7 +32,7 @@ Version 0.7 :
 
 Version 0.6 :
 25/09/2026
-* 
+* Ajout des boutons permettant d'ouvrir la géolocalisation et le parcours dans Google Map, OpenStreetMap, Esri, IGN.
 
 ***
 
