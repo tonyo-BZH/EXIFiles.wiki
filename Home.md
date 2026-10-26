@@ -1,7 +1,7 @@
 # EXIFiles Wiki
 
 
-<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/logos/titre.png" alt="Description" width="500">
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/logos/titre.png" alt="logo" width="500">
 
 
 
