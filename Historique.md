@@ -8,20 +8,21 @@ Version 1.1 :
 
 Version 1.0 : 
 26/10/2026
-* Version mise en ligne sur Github et SourceForge
-* Ajout de l'export du parcours en GPX
+* Version mise en ligne sur Github et SourceForge.
+* Ajout de l'export du parcours en GPX.
 
 ***
 
 Version 0.9 : 
-08/10/2026
-* Ajout de visuels caractérisant l'application (icones, favicon, logo, bandeau)
+18/10/2026
+* Ajout de visuels / graphismes caractérisant l'application (icones, favicon, logo, bandeau).
+* Ajout d'un indicateur de connexion à un réseau.
 
 ***
 
 Version 0.8 : 
 08/10/2026
-* Ajout du choix du thème : sombre/clair
+* Ajout du choix du thème : sombre/clair.
 * Ajout du choix de la carte intégrée à la page web : Plan (Esri), Satellite (Esri), Plan (IGN France), Photographies aériennes (IGN France), Relief (Open TopoMap), OpenStreetMap.
 
 ***
@@ -40,30 +41,30 @@ Version 0.6 :
 
 Version 0.5 :
 20/09/2026
-* Affichage du parcours de plusieurs fichiers dans une carte intégré à la page web
+* Affichage du parcours de plusieurs fichiers dans une carte intégré à la page web.
 
 ***
 
 Version 0.4 :
 18/09/2026
-* Ajout du choix de la police de caractère : Comic sans MS / Dys
-* Export des métadonnées en JSON et CSV
+* Ajout du choix de la police de caractère : Comic sans MS / Dys.
+* Export des métadonnées en JSON et CSV.
 
 ***
 
 Version 0.3 :
 17/09/2026
-* Affichage de la géolocalisation dans une carte intégrée à la page web, dans l'onglet GPS
+* Affichage de la géolocalisation dans une carte intégrée à la page web, dans l'onglet GPS.
 
 ***
 
 Version 0.2 :
 15/09/2026
-* Possibilité de charger plusieurs fichiers dans la page et de les lister
+* Possibilité de charger plusieurs fichiers dans la page et de les lister.
 
 ***
 
 Version 0.1 :
 13/09/2026
-* Version initiale, affichage des données EXIF d'un fichier dans une page Web
+* Version initiale, affichage des données EXIF d'un fichier dans une page Web.
 
