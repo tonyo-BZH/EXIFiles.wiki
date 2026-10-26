@@ -1,5 +1,6 @@
 * [Accueil](home)
 * [Fonctionnalités](fonctionnalités)
+  * [Fonctionnalités](fonctionnalités#indicateurs)
 * [Tuto vidéo](tuto)
 * [Limites et contraintes connues](Limites)
 * [Liste des bibliothèques tierces utilisées](Bibliothèques-tierces)
