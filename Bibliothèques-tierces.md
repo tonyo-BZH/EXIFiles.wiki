@@ -2,10 +2,10 @@ Cette appli HTML contient est un fichier qui intègre plusieurs scripts et bibli
 
 * Les images et logos propres à EXIFiles sont **intégrés** au code HTML.
 
-* la police de caractères "_OpenDyslexic_" est **intégrée** au code HTML. Le site officiel permettant de voir les sources de cette police de caractère est ici : https://opendyslexic.org/
+* la police de caractères "_OpenDyslexic_" _(version 0.91.12 du 19/06/2024)_ est **intégrée** au code HTML. Le site officiel permettant de voir les sources de cette police de caractère est ici : https://opendyslexic.org/
 
-* La bibliothèque JS qui permet de lire les métadonnées des fichiers audios et vidéos des fichiers est **intégrée** au code HTML. Il s'agit de _jsmediatags.min.js_ qui est la version minifiée de la bibliothèque JavaScript jsmediatags, conçue pour lire les métadonnées (ID3v1, ID3v2, MP4, FLAC) de fichiers audio directement dans le navigateur. le code source est ici : https://github.com/aadsm/jsmediatags
+* La bibliothèque JS qui permet de lire les métadonnées des fichiers audios et vidéos des fichiers est **intégrée** au code HTML. Il s'agit de _jsmediatags.min.js_ _(en version 3.9.7)_ qui est la version minifiée de la bibliothèque JavaScript jsmediatags, conçue pour lire les métadonnées (ID3v1, ID3v2, MP4, FLAC) de fichiers audio directement dans le navigateur. le code source est ici : https://github.com/aadsm/jsmediatags
 
-* La bibliothèque JS qui permet de lire les métadonnées des fichiers de types images est **intégrée** au code HTML. Il s'agit de _full.umd_ de EXIFR. le code source est ici : https://github.com/MikeKovarik/exifr?utm_source=chatgpt.com
+* La bibliothèque JS qui permet de lire les métadonnées des fichiers de types images est **intégrée** au code HTML. Il s'agit de _full.umd_ de EXIFR. le code source est ici : https://github.com/MikeKovarik/exifr
 
-* La librairie JS permettant de gérer l'affichage interactive des cartes directement dans la page web, et permettant de positionner les coordonnées GPS est **intégrée** au HTML. Il s'agit de "_Leaflet_" version 1.9.4+v1.d15112. Les sources de cette librairie sont ici : https://leafletjs.com
+* La librairie JS permettant de gérer l'affichage interactive des cartes directement dans la page web, et permettant de positionner les coordonnées GPS est **intégrée** au HTML. Il s'agit de "_Leaflet_" _(version 1.9.4+v1.d15112)_. Les sources de cette librairie sont ici : https://leafletjs.com
