@@ -1,13 +1,13 @@
 Historique des mises à jour :
 
 **Version 1.1 :**  
-_??/10/2026_
+_26/10/2026_
 * Ajout de la vérification de disponibilité de mise à jour en ligne
 
 ***
 
 **Version 1.0 :**  
-_26/10/2026_
+_25/10/2026_
 * Version mise en ligne sur Github et SourceForge.
 * Ajout de l'export du parcours en GPX.
 
