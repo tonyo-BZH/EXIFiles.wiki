@@ -1,6 +1,6 @@
 * [Accueil](Home)
 * [Fonctionnalités](Fonctionnalités)
-* [Limites](Limites et contraintes connues)
+* [Limites et contraintes connues](Limites)
 * [Tuto vidéo](Tuto vidéo)
 * [Historique des mises à jours](Historique des mises à jours)
 * [En prévision...](En prévision...)
