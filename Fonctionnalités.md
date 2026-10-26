@@ -1,6 +1,7 @@
 
 
-* Tableau des fichiers avec miniature, nom, type, taille, date de création (prise de vue), date de modification, dimensions des images et durée des fichiers audio ou vidéo.
+# Tableau des fichiers  
+ avec miniatures, nom, type, taille, date de création (prise de vue), date de modification, dimensions des images et durée des fichiers audio ou vidéo.
 > * Tri de la liste en cliquant sur les titres des colonnes
 > * filtre
 > * retrait d’un fichier de la liste en cliquant sur la croix associée
