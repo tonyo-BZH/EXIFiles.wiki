@@ -4,4 +4,5 @@
 * [Tuto vidéo](Tuto)
 * [Historique des mises à jours](Historique)
 * [En prévision...](Prévision...)
+* [Pourquoi ce nom ?](Origine)
 * [Confidentialité](Confidentialité)
