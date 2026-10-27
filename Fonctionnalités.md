@@ -1,6 +1,20 @@
+## Importation de fichiers  
 
+* Import de fichiers
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/deposer.png" alt="deposer" width="300">
+<br>
+<br><img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/choix-fichier.png" alt="choix-fichier" width="600">
+<br>
+<br>
 
-## Tableau des fichiers  
+* Import d'un dossier contenant des fichiers
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/dossier.png" alt="dossier">
+<br>
+<br><img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/choix-dossier.png" alt="choix-dossier" width="600">
+<br>
+<br>
+
+## Listage des fichiers en tableau  
 
 * Affichage des miniatures d'image, nom, type, taille, date de création (prise de vue), date de modification, dimensions des images et durée des fichiers audio ou vidéo.
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/liste.png" alt="tableau" width="800">
