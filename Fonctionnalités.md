@@ -92,11 +92,13 @@
 
 *  indicateur de connexion. (relié au réseau ou non)
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/en-ligne.png" alt="en-ligne">
+<br>
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/hors-ligne.png" alt="hors-ligne">
 <br>
 <br>
 *  Disponibilité d'une mise à jour en ligne
-<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/ea-jour.png" alt="a-jour">
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/a-jour.png" alt="a-jour">
+<br>
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/maj-non-verif.png" alt="maj-non-verif">
 <br>
 <br>
