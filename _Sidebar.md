@@ -1,6 +1,7 @@
 * [Accueil](home)
 * [Fonctionnalités](fonctionnalités)
-  * [Tableau des fichiers](fonctionnalités#tableau-des-fichiers)
+  * [Importation des fichiers](fonctionnalités#importation-des-fichiers)
+  * [Listage des fichiers en tableau](fonctionnalités#listage-des-fichiers-en-tableau)
   * [Vue détaillée en onglets](fonctionnalités#vue-détaillée-en-onglets)
   * [Onglet GPS](fonctionnalités#onglet-gps)
   * [Mode parcours](fonctionnalités#mode-parcours)
