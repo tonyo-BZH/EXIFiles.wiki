@@ -1,0 +1,19 @@
+1. Fourniture « en l’état ». EXIFiles est fourni « en l’état » et « selon disponibilité », sans garantie d’aucune sorte, expresse ou implicite, notamment quant à son exactitude, sa fiabilité, son absence d’erreur, sa disponibilité, son adéquation à un usage particulier ou son bon fonctionnement sur un appareil ou un navigateur donné.
+
+2. Limitation de responsabilité. Dans les limites autorisées par la loi, l’auteur ne pourra en aucun cas être tenu responsable des dommages directs ou indirects (perte de données, perte de temps, interruption d’activité, préjudice d’image, etc.) résultant de l’utilisation ou de l’impossibilité d’utiliser le logiciel, même s’il a été informé de la possibilité de tels dommages.
+
+3. Exactitude des informations affichées. Les métadonnées affichées sont lues dans les fichiers eux-mêmes : elles peuvent être absentes, incomplètes, erronées ou modifiées (horloge de l’appareil mal réglée, position GPS approximative, logiciel de retouche). Les cartes, le parcours (tracé reliant les photos dans l’ordre chronologique) et les distances (à vol d’oiseau) sont donnés à titre indicatif et ne reflètent pas nécessairement le trajet réellement effectué. Ces informations n’ont aucune valeur probante et ne doivent pas servir de preuve ni de base à une décision importante sans vérification indépendante.
+
+4. Données personnelles et exports. Les fichiers sont traités localement dans le navigateur et ne sont pas envoyés par l’application. Les métadonnées, miniatures et exports (JPG, PDF, GPX, CSV, JSON) peuvent toutefois révéler des données personnelles : lieux, dates, noms d’appareils ou d’auteurs, personnes visibles sur les images. L’utilisateur est seul responsable de la conservation et de la diffusion de ces données, du droit de traiter les fichiers qu’il charge et du respect de la réglementation applicable (protection des données personnelles, droit à l’image, droit d’auteur).
+
+5. Services et composants tiers. L’application utilise des services et composants qui n’appartiennent pas à l’auteur : fonds de carte (Esri, IGN, OpenStreetMap, OpenTopoMap), liens vers Google Maps, GitHub, bibliothèques logicielles et police de caractères intégrées. Ils sont soumis à leurs propres conditions d’utilisation et de licence, que l’utilisateur s’engage à respecter, notamment les mentions de source. L’auteur ne contrôle ni leur disponibilité, ni leur contenu, ni leur évolution, et n’est lié à aucun de ces services. Les noms et logos cités restent la propriété de leurs titulaires. Le clic sur un lien externe fait quitter l’application ; l’utilisation de ces sites relève de leurs propres règles.
+
+6. Fichiers de l’utilisateur. L’application est conçue pour lire les fichiers sans les modifier, et le bouton de retrait ne retire un fichier que de la liste affichée. Il est néanmoins recommandé de conserver une sauvegarde de ses fichiers.
+
+7. Usage pédagogique. L’application est destinée à un usage pédagogique. Lorsqu’elle est utilisée avec des élèves, il appartient à l’enseignant ou à l’établissement de choisir les fichiers utilisés et de s’assurer du cadre légal et de l’information des personnes concernées (accord pour l’utilisation d’images de personnes, par exemple).
+
+8. Mises à jour et assistance. La vérification de version est donnée à titre informatif. L’auteur ne s’engage ni à maintenir, ni à faire évoluer l’application, ni à fournir une assistance, et peut cesser son développement à tout moment.
+
+9. Limites légales. Aucune disposition du présent article n’exclut ou ne limite une responsabilité qui ne peut l’être en vertu de la loi applicable, notamment en cas de dol, de faute lourde ou de dommage corporel.
+
+10. Acceptation. L’utilisation d’EXIFiles vaut acceptation du présent article.
