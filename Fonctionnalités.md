@@ -2,6 +2,7 @@
 
 ## Tableau des fichiers  
 * Affichage des miniatures d'image, nom, type, taille, date de création (prise de vue), date de modification, dimensions des images et durée des fichiers audio ou vidéo.
+![liste](https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/liste.png)  
 * Tri de la liste en cliquant sur les titres des colonnes
 * filtre
 * retrait d’un fichier de la liste en cliquant sur la croix associée.
