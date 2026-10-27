@@ -82,7 +82,8 @@ _Si aucun des fichiers de la liste ne contient de coordonnées GPS le tracé du 
 <br>
 
 * Toutes les photos géolocalisées sur une même carte, reliées dans l’ordre chronologique, avec repères numérotés, miniature au survol, distance et période
-
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/apercu-parcours.png" alt="apercu-parcours">
+<br>
 
 
 * Copie du parcours en GPX.
