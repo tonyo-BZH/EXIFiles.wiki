@@ -15,7 +15,7 @@ Une sélection multiples de plusieurs fichiers est possible.
 <br>
 <br>
 
-## Listage des fichiers en tableau  
+# Listage des fichiers en tableau  
 
 * Affichage des miniatures d'image, nom, type, taille, date de création (prise de vue), date de modification, dimensions des images et durée des fichiers audio ou vidéo.
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/liste.png" alt="tableau" width="800">
@@ -43,7 +43,7 @@ Une sélection multiples de plusieurs fichiers est possible.
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/supprimer.png" alt="supprimer"> 
 
 
-## Vue détaillée en onglets  
+# Vue détaillée en onglets  
 * Rangement par catégorie, avec le nombre de champs de chacun : Général, EXIF, GPS, IPTC, XMP, profil ICC, tags audio et frames ID3.
 
 * Copie des métadonnées d’un fichier en JSON.
@@ -60,7 +60,7 @@ Une sélection multiples de plusieurs fichiers est possible.
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/coller-csv.png" alt="coller-csv" width="300">  
 
 
-## Onglet GPS  
+# Onglet GPS  
 * Géolocalisation dans une carte interactive avec plusieurs fonds (Esri plan et satellite, IGN plan et photographies aériennes, OpenTopoMap, OpenStreetMap)
 <br>
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/geol.png" alt="geol" width="600">>
@@ -78,7 +78,7 @@ Une sélection multiples de plusieurs fichiers est possible.
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/ouvrir-open.png" alt="ouvrir-open">
 
 
-## Mode parcours
+# Mode parcours
 
 _Si aucun des fichiers de la liste ne contient de coordonnées GPS le tracé du parcours est impossible_  
 
@@ -111,14 +111,14 @@ L'export génère une légende listant chaque photo numérotée et sa miniature.
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/export-parcours2.jpg" alt="export-parcours2" width="500">
 <br>
 
-## Mode Démo
+# Mode Démo
 * Chargement dans la liste de photos fictives permettant de tracer un parcours de démonstration.
 <br>
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/demo.png" alt="demo" width="120">
 <br>
 
 
-## Personnalisation de l'affichage
+# Personnalisation de l'affichage
 * Thèmes clair et sombre
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/claire.png" alt="claire">
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/sombre.png" alt="sombre">
@@ -130,7 +130,7 @@ L'export génère une légende listant chaque photo numérotée et sa miniature.
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/dys.png" alt="dys">
 <br>
 
-## Indicateurs
+# Indicateurs
 
 *  Indicateur de connexion. (relié au réseau ou non)
 <br>
