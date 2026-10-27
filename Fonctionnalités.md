@@ -93,6 +93,10 @@ _Si aucun des fichiers de la liste ne contient de coordonnées GPS le tracé du 
 
 
 * Export de la carte (au zoom affiché) en image JPG ou en PDF ; avec une légende listant chaque photo numérotée et sa miniature.
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/exporter-jpg.png" alt="exporter-jpg">
+<br>
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/exporter-pdf.png" alt="exporter-pdf">
+<br>
 
 ## Mode Démo
 * Chargement dans la liste de photos fictives permettant de tracer un parcours de démonstration.
