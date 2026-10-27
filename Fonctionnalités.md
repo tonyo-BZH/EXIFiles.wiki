@@ -46,7 +46,7 @@ Une sélection multiples de plusieurs fichiers est possible.
 
 * Rangement par catégorie, avec le nombre de champs de chacun : Général, EXIF, GPS, IPTC, XMP, profil ICC, tags audio et frames ID3.
 <br>
-Lors de la sélection d'un fichier de la liste, la présentation des métadonnées de celui_ci se fait par onglets
+Lors de la sélection d'un fichier de la liste, la présentation des métadonnées de celui-ci se fait par onglets
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/onglets.png" alt="onglets" width="800">  
 <br>
 <br>
@@ -128,7 +128,7 @@ L'export génère une légende listant chaque photo numérotée et sa miniature 
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/export-parcours.jpg" alt="export-parcours" width="600">
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/export-parcours2.jpg" alt="export-parcours2" width="600">
 <br>
-
+<br>
 
 * Boutons pour ouvrir le lieu dans Google Maps, OpenStreetMap, Esri ou IGN.
 <br>
