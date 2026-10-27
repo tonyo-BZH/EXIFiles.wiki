@@ -103,12 +103,17 @@
 *  Disponibilité d'une mise à jour en ligne
 <br>
 > En vert quand il vous êtes à jour
+<br>
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/a-jour.png" alt="a-jour">
 <br>
+<br>
 > En jaune quand il n'est pas possible de vérifier s'il y a des mises à jours (hors connexion ou limitation du dépôt Github)
+<br>
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/maj-non-verif.png" alt="maj-non-verif">
 <br>
+<br>
 > En rouge quand une nouvelle mise à jour à été détectée
+<br>
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/maj-dispo.png" alt="maj-dispo">
 <br>
 <br>
