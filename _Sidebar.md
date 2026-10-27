@@ -4,6 +4,7 @@
   * [Vue détaillée en onglets](fonctionnalités#vue-détaillée-en-onglets)
   * [Onglet GPS](fonctionnalités#onglet-gps)
   * [Mode parcours](fonctionnalités#mode-parcours)
+  * [Mode Démo](fonctionnalités#mode-démo)
   * [Personnalisation de l'affichage](fonctionnalités#personnalisation-de-laffichage)
   * [Indicateurs](fonctionnalités#indicateurs)
 * [Tuto vidéo](tuto)
