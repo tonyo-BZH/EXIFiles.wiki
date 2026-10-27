@@ -21,6 +21,9 @@
 * Copie du parcours en GPX.
 * Export de la carte (au zoom affiché) en image JPG ou en PDF ; avec une légende listant chaque photo numérotée et sa miniature.
 
+## Mode Démo
+* Chargement dans la liste de photos fictives permettant de tracer un parcours de démonstration.
+
 ## Personnalisation de l'affichage
 * Thèmes clair et sombre
 * Mode police adaptée à la dyslexie _(OpenDyslexic)_ ou _Comic sans MS_
