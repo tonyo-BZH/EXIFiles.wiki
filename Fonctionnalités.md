@@ -72,13 +72,22 @@
 ## Mode Démo
 * Chargement dans la liste de photos fictives permettant de tracer un parcours de démonstration.
 <br>
-<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/demo.png" alt="demo">
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/demo.png" alt="demo" width="120">
 <br>
 
 
 ## Personnalisation de l'affichage
 * Thèmes clair et sombre
+<br>
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/claire.png" alt="claire">
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/sombre.png" alt="sombre">
+<br>
+
 * Mode police adaptée à la dyslexie _(OpenDyslexic)_ ou _Comic sans MS_
+<br>
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/comic.png" alt="comic" width="120">
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/dys.png" alt="dys" width="120">
+<br>
 
 ## Indicateurs
 *  indicateur de connexion. (relié au réseau ou non)
