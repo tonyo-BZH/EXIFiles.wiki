@@ -12,4 +12,4 @@ _Car les fichiers cachent des informations / indices que cette application nous 
 
 D'où les images (logo, bandeau) avec un design rappelant cette série ;-))
 
-![alt](https://github.com/tonyo-BZH/EXIFiles/blob/main/logos/bandeau_slogan.jpg)
+![bandeau](https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/logos/bandeau_slogan.jpg)
