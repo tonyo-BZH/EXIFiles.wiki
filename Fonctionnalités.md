@@ -1,17 +1,26 @@
 
 
 ## Tableau des fichiers  
+
 * Affichage des miniatures d'image, nom, type, taille, date de création (prise de vue), date de modification, dimensions des images et durée des fichiers audio ou vidéo.
-<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/liste.png" alt="tableau" width="800">  
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/liste.png" alt="tableau" width="800">
+<br>
+<br>
 
 * Tri de la liste en cliquant sur les titres des colonnes
-<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/tri-liste.png" alt="tri" width="800">  
+<br>
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/tri-liste.png" alt="tri" width="800">
+<br>
+<br>
+
 
 * filtre
 
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/filtre.png" alt="filtre" width="500">  
-
+<br>
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/liste-filtrée.png" alt="liste-filtrée" width="800">  
+<br>
+<br>
 
 * retrait d’un fichier de la liste en cliquant sur la croix associée.
 
@@ -25,31 +34,28 @@
 * Copie de toutes les métadonnées d’un fichier en JSON.
 
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/copier-json.png" alt="copier-json">  
-  
-Texte généré :  
-
+<br>
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/coller-json.png" alt="coller-json" width="300">  
 
 
 * Copie de toutes les métadonnées d’un fichier en CSV.
 
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/copier-csv.png" alt="copier-csv">  
-  
-Texte généré :  
-
+<br> 
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/coller-csv.png" alt="coller-csv" width="300">  
 
 
 ## Onglet GPS  
 * Géolocalisation dans une carte interactive avec plusieurs fonds (Esri plan et satellite, IGN plan et photographies aériennes, OpenTopoMap, OpenStreetMap)
 * Boutons pour ouvrir le lieu dans Google Maps, OpenStreetMap, Esri ou IGN.
-<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/ouvrir-esri.png" alt="ouvrir-esri">  
-
-<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/ouvrir-google.png" alt="ouvrir-google">  
-
-<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/ouvrir-ign.png" alt="ouvrir-ign">  
-
-<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/ouvrir-open.png" alt="ouvrir-open">  
+<br>
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/ouvrir-esri.png" alt="ouvrir-esri">
+<br>
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/ouvrir-google.png" alt="ouvrir-google">
+<br>
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/ouvrir-ign.png" alt="ouvrir-ign">
+<br>
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/ouvrir-open.png" alt="ouvrir-open">
 
 
 ## Mode parcours
