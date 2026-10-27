@@ -72,6 +72,18 @@ Lors de la sélection d'un fichier de la liste, la présentation des métadonné
 <br>
 <br>
 
+* Export de la carte (au zoom affiché et avec le type de carte affichée) en image JPG et en PDF.
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/exporter-jpg.png" alt="exporter-jpg">
+<br>
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/exporter-pdf.png" alt="exporter-pdf">
+<br>
+<br>
+L'export génère une légende avec la miniature de la photo, son nom et ses coordonnées GPS.
+<br>
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/export-gps1.jpg" alt="export-gps1" width="500">
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/export-gps2.jpg" alt="export-gps2" width="500">
+<br>
+
 * Boutons pour ouvrir le lieu dans Google Maps, OpenStreetMap, Esri ou IGN.
 <br>
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/ouvrir-esri.png" alt="ouvrir-esri">
@@ -104,7 +116,7 @@ _Si aucun des fichiers de la liste ne contient de coordonnées GPS le tracé du 
 <br>
 <br>
 
-* Export de la carte (au zoom affiché et avec le type de carte affichée) en image JPG et en PDF.
+* Export du parcours sur la carte (au zoom affiché et avec le type de carte affichée) en image JPG et en PDF.
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/exporter-jpg.png" alt="exporter-jpg">
 <br>
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/exporter-pdf.png" alt="exporter-pdf">
