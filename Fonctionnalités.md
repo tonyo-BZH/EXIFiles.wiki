@@ -29,7 +29,7 @@ Une sélection multiples de plusieurs fichiers est possible.
 <br>
 
 
-* Filtre
+* Filtre par nom, type, ou extension de fichier
 
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/filtre.png" alt="filtre" width="500">  
 <br>
