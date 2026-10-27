@@ -1,5 +1,8 @@
 Historique des mises à jour :  
 
+téléchargement de l'appli sur la page des [release](https://github.com/tonyo-BZH/EXIFiles/releases)  
+
+
 **Version 1.2 :**  
 _27/10/2026_
 * Ajout de la vérification d'un mode "Démo" qui charge automatiquement le parcours avec 5 photos.
