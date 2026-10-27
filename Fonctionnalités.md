@@ -43,6 +43,14 @@ Texte généré :
 ## Onglet GPS  
 * Géolocalisation dans une carte interactive avec plusieurs fonds (Esri plan et satellite, IGN plan et photographies aériennes, OpenTopoMap, OpenStreetMap)
 * Boutons pour ouvrir le lieu dans Google Maps, OpenStreetMap, Esri ou IGN.
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/ouvrir-esri.png" alt="ouvrir-esri">  
+
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/ouvrir-google.png" alt="ouvrir-google">  
+
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/ouvrir-ign.png" alt="ouvrir-ign">  
+
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/ouvrir-open.png" alt="ouvrir-open">  
+
 
 ## Mode parcours
 * toutes les photos géolocalisées sur une même carte, reliées dans l’ordre chronologique, avec repères numérotés, miniature au survol, distance et période
