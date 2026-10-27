@@ -83,6 +83,7 @@ L'export génère une légende avec la miniature de la photo, son nom et ses coo
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/export-gps1.jpg" alt="export-gps1" width="600">
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/export-gps2.jpg" alt="export-gps2" width="600">
 <br>
+<br>
 
 * Boutons pour ouvrir le lieu dans Google Maps, OpenStreetMap, Esri ou IGN.
 <br>
@@ -93,7 +94,7 @@ L'export génère une légende avec la miniature de la photo, son nom et ses coo
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/ouvrir-ign.png" alt="ouvrir-ign">
 <br>
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/ouvrir-open.png" alt="ouvrir-open">
-
+<br>
 
 # Mode parcours
 
@@ -126,6 +127,18 @@ L'export génère une légende listant chaque photo numérotée et sa miniature 
 <br>
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/export-parcours.jpg" alt="export-parcours" width="600">
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/export-parcours2.jpg" alt="export-parcours2" width="600">
+<br>
+
+
+* Boutons pour ouvrir le lieu dans Google Maps, OpenStreetMap, Esri ou IGN.
+<br>
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/ouvrir-esri.png" alt="ouvrir-esri">
+<br>
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/ouvrir-google.png" alt="ouvrir-google">
+<br>
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/ouvrir-ign.png" alt="ouvrir-ign">
+<br>
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/ouvrir-open.png" alt="ouvrir-open">
 <br>
 
 # Mode Démo
