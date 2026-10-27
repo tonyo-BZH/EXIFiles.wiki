@@ -76,7 +76,7 @@ Une sélection multiples de plusieurs fichiers est possible.
 
 ## Mode parcours
 <br>
-Si aucun des fichiers de la liste ne contient de coordonnées GPS le tracé du parcours est impossible
+_Si aucun des fichiers de la liste ne contient de coordonnées GPS le tracé du parcours est impossible_
 <br>
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/parcours-aucun.png" alt="parcours-aucun" width="300">
 <br>
