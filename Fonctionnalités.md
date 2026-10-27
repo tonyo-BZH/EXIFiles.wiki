@@ -38,20 +38,25 @@ Une sélection multiples de plusieurs fichiers est possible.
 <br>
 
 * Retrait d’un fichier de la liste en cliquant sur la croix associée.
-
-
+<br>
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/supprimer.png" alt="supprimer"> 
-
+<br>
 
 # Vue détaillée en onglets  
+
 * Rangement par catégorie, avec le nombre de champs de chacun : Général, EXIF, GPS, IPTC, XMP, profil ICC, tags audio et frames ID3.
+<br>
+Lors de la sélection d'un fichier de la liste, la présentation des métadonnées de celui_ci se fait par onglets
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/onglets.png" alt="onglets" width="800">  
+<br>
+<br>
 
 * Copie des métadonnées d’un fichier en JSON.
 
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/copier-json.png" alt="copier-json">  
 <br>
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/coller-json.png" alt="coller-json" width="300">  
-
+<br>
 
 * Copie des métadonnées d’un fichier en CSV.
 
