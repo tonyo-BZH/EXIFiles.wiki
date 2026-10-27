@@ -11,5 +11,3 @@ _Le tout me rappelant nostalgiquement une série que j'aimais bien :_ X-Files : 
 _Car les fichiers cachent des informations / indices que cette application nous montre. un peut comme les agents Scully et Mulder qui cherchent des indices..._
 
 D'où les images (logo, bandeau) avec un design rappelant cette série ;-))
-
-![bandeau](https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/logos/bandeau_slogan.jpg)
