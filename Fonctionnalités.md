@@ -14,7 +14,7 @@
 <br>
 
 
-* filtre
+* Filtre
 
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/filtre.png" alt="filtre" width="500">  
 <br>
@@ -22,23 +22,23 @@
 <br>
 <br>
 
-* retrait d’un fichier de la liste en cliquant sur la croix associée.
+* Retrait d’un fichier de la liste en cliquant sur la croix associée.
 
 
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/supprimer.png" alt="supprimer"> 
 
 
 ## Vue détaillée en onglets  
-* par catégorie, avec le nombre de champs de chacun : Général, EXIF, GPS, IPTC, XMP, profil ICC, tags audio et frames ID3.
+* Rangement par catégorie, avec le nombre de champs de chacun : Général, EXIF, GPS, IPTC, XMP, profil ICC, tags audio et frames ID3.
 
-* Copie de toutes les métadonnées d’un fichier en JSON.
+* Copie des métadonnées d’un fichier en JSON.
 
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/copier-json.png" alt="copier-json">  
 <br>
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/coller-json.png" alt="coller-json" width="300">  
 
 
-* Copie de toutes les métadonnées d’un fichier en CSV.
+* Copie des métadonnées d’un fichier en CSV.
 
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/copier-csv.png" alt="copier-csv">  
 <br> 
@@ -47,6 +47,7 @@
 
 ## Onglet GPS  
 * Géolocalisation dans une carte interactive avec plusieurs fonds (Esri plan et satellite, IGN plan et photographies aériennes, OpenTopoMap, OpenStreetMap)
+
 * Boutons pour ouvrir le lieu dans Google Maps, OpenStreetMap, Esri ou IGN.
 <br>
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/ouvrir-esri.png" alt="ouvrir-esri">
@@ -59,7 +60,8 @@
 
 
 ## Mode parcours
-* toutes les photos géolocalisées sur une même carte, reliées dans l’ordre chronologique, avec repères numérotés, miniature au survol, distance et période
+* Toutes les photos géolocalisées sur une même carte, reliées dans l’ordre chronologique, avec repères numérotés, miniature au survol, distance et période
+
 * Copie du parcours en GPX.
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/copier-gpx.png" alt="copier-gpx">
 <br>
@@ -90,7 +92,7 @@
 
 ## Indicateurs
 
-*  indicateur de connexion. (relié au réseau ou non)
+*  Indicateur de connexion. (relié au réseau ou non)
 <br>
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/en-ligne.png" alt="en-ligne">
 <br>
@@ -100,8 +102,13 @@
 
 *  Disponibilité d'une mise à jour en ligne
 <br>
+> En vert quand il vous êtes à jour
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/a-jour.png" alt="a-jour">
 <br>
+> En jaune quand il n'est pas possible de vérifier s'il y a des mises à jours (hors connexion ou limitation du dépôt Github)
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/maj-non-verif.png" alt="maj-non-verif">
+<br>
+> En rouge quand une nouvelle mise à jour à été détectée
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/maj-dispo.png" alt="maj-dispo">
 <br>
 <br>
