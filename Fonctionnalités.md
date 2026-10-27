@@ -16,13 +16,19 @@
 * retrait d’un fichier de la liste en cliquant sur la croix associée.
 
 
-<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/supprimer.png" alt="supprimé"> 
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/supprimer.png" alt="supprimer"> 
 
 
 ## Vue détaillée en onglets  
 * par catégorie, avec le nombre de champs de chacun : Général, EXIF, GPS, IPTC, XMP, profil ICC, tags audio et frames ID3.
+
 * Copie de toutes les métadonnées d’un fichier en JSON ou en CSV.
 
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/copier-json.png" alt="copier-json">  
+  
+Texte généré :  
+
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/coller-json.png" alt="coller-json" width="300">  
 
 ## Onglet GPS  
 * Géolocalisation dans une carte interactive avec plusieurs fonds (Esri plan et satellite, IGN plan et photographies aériennes, OpenTopoMap, OpenStreetMap)
