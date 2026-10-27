@@ -2,10 +2,21 @@
 
 ## Tableau des fichiers  
 * Affichage des miniatures d'image, nom, type, taille, date de création (prise de vue), date de modification, dimensions des images et durée des fichiers audio ou vidéo.
-![liste](https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/liste.png)  
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/liste.png" alt="tableau" width="800">  
+
 * Tri de la liste en cliquant sur les titres des colonnes
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/tri-liste.png" alt="tri" width="800">  
+
 * filtre
+
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/filtre.png" alt="filtre" width="500">  
+
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/liste-filtrée.png" alt="liste-filtrée" width="800">  
+
 * retrait d’un fichier de la liste en cliquant sur la croix associée.
+
+
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/supprimer.png" alt="supprimé"> 
 
 
 ## Vue détaillée en onglets  
