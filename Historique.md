@@ -1,8 +1,14 @@
-Historique des mises à jour :
+Historique des mises à jour :  
+
+**Version 1.2 :**  
+_27/10/2026_
+* Ajout de la vérification d'un mode "Démo" qui charge automatiquement le parcours avec 5 photos.
+
+***
 
 **Version 1.1 :**  
 _26/10/2026_
-* Ajout de la vérification de disponibilité de mise à jour en ligne
+* Ajout de la vérification de disponibilité de mise à jour en ligne.
 
 ***
 
