@@ -3,6 +3,7 @@
 * Import de fichiers
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/deposer.png" alt="deposer" width="300">
 <br>
+Une sélection multiples de plusieurs fichiers est possible.
 <br><img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/choix-fichier.png" alt="choix-fichier" width="600">
 <br>
 <br>
