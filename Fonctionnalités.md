@@ -100,8 +100,8 @@ _Si aucun des fichiers de la liste ne contient de coordonnées GPS le tracé du 
 <br>
 L'export génère une légende listant chaque photo numérotée et sa miniature.
 <br>
-<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/export-parcours.png" alt="export-parcours">
-<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/export-parcours2.png" alt="export-parcours2">
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/export-parcours.jpg" alt="export-parcours" width="500">
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/export-parcours2.jpg" alt="export-parcours2" width="500">
 <br>
 
 ## Mode Démo
