@@ -90,12 +90,18 @@ _Si aucun des fichiers de la liste ne contient de coordonnées GPS le tracé du 
 <br>
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/coller-gpx.png" alt="coller-gpx" width="650">
 <br>
+<br>
 
-
-* Export de la carte (au zoom affiché) en image JPG ou en PDF ; avec une légende listant chaque photo numérotée et sa miniature.
+* Export de la carte (au zoom affiché et avec le type de carte affichée) en image JPG et en PDF.
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/exporter-jpg.png" alt="exporter-jpg">
 <br>
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/exporter-pdf.png" alt="exporter-pdf">
+<br>
+<br>
+L'export génère une légende listant chaque photo numérotée et sa miniature.
+<br>
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/export-parcours.png" alt="export-parcours">
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/export-parcours2.png" alt="export-parcours2">
 <br>
 
 ## Mode Démo
