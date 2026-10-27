@@ -1,7 +1,8 @@
 # EXIFiles Wiki
 
 
-<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/logos/titre.png" alt="logo" width="500">
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/logos/titre.png" alt="logo" width="500">  
+
 ![bandeau](https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/logos/bandeau_slogan.jpg)
 
 
