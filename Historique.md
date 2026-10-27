@@ -1,7 +1,5 @@
-Historique des mises à jour :  
-
-téléchargement de l'appli sur la page des [release](https://github.com/tonyo-BZH/EXIFiles/releases)  
-
+Historique des mises à jour - téléchargement de l'appli sur la page des [release](https://github.com/tonyo-BZH/EXIFiles/releases)  
+***
 
 **Version 1.2 :**  
 _27/10/2026_
