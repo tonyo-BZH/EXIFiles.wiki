@@ -1,4 +1,4 @@
-## Importation de fichiers  
+### Importation de fichiers  
 
 * Import de fichiers
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/deposer.png" alt="deposer" width="300">
@@ -62,6 +62,10 @@ Une sélection multiples de plusieurs fichiers est possible.
 
 ## Onglet GPS  
 * Géolocalisation dans une carte interactive avec plusieurs fonds (Esri plan et satellite, IGN plan et photographies aériennes, OpenTopoMap, OpenStreetMap)
+<br>
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/geol.png" alt="geol" width="650">>
+<br>
+<br>
 
 * Boutons pour ouvrir le lieu dans Google Maps, OpenStreetMap, Esri ou IGN.
 <br>
