@@ -15,3 +15,4 @@
 * [Pourquoi ce nom ?](origine)
 * [Confidentialité](confidentialité)
 * [Historique des mises à jours](historique)
+* [Clause de NON Responsabilité](non-responsabilité)
