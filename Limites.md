@@ -1,3 +1,4 @@
+* L'application n'est proposée qu'en Français, mais la plupart des navigateur propose des traducteur à la volé, il n'est donc pas nécessaire de générer différentes versions de langues.
 
 * Un navigateur ne peut pas lire la vraie date de création d’un fichier : la colonne « Créé le » utilise la date de prise de vue EXIF quand elle existe.
 
@@ -11,4 +12,4 @@
 
 * Téléchargement des exports (JPG, PDF) : sous iOS, il passe parfois par une confirmation ou s’ouvre dans un onglet au lieu d’aller dans le dossier de téléchargements.
 
-* Les photos HEIC ne s’affichent que dans Safari, mais leurs métadonnées restent lisibles dans les autres navigateurs.
+* Les miniatures des photos HEIC ne s’affichent que dans Safari, mais leurs métadonnées restent lisibles dans les autres navigateurs. Les miniatures ne peuvent s'afficher que si votre navigateur est capables de les afficher, l'application ne contient pas de convertisseur de format.
