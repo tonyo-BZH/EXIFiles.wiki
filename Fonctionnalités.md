@@ -61,10 +61,20 @@
 ## Mode parcours
 * toutes les photos géolocalisées sur une même carte, reliées dans l’ordre chronologique, avec repères numérotés, miniature au survol, distance et période
 * Copie du parcours en GPX.
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/copier-gpx.png" alt="copier-gpx">
+<br>
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/coller-gpx.png" alt="coller-gpx" width="650">
+<br>
+
+
 * Export de la carte (au zoom affiché) en image JPG ou en PDF ; avec une légende listant chaque photo numérotée et sa miniature.
 
 ## Mode Démo
 * Chargement dans la liste de photos fictives permettant de tracer un parcours de démonstration.
+<br>
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/demo.png" alt="demo">
+<br>
+
 
 ## Personnalisation de l'affichage
 * Thèmes clair et sombre
