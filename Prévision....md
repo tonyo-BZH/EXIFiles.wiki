@@ -4,6 +4,6 @@ Quelques idées pour les prochaines versions :
 
 * ajouter lien en bas de page pour accéder à la page sourceforge ou Github (wiki, blog, téléchargement, tuto ...)
 
-* ajouter un bouton : supprimer les EXIF confidentiel
+* ajouter un bouton : supprimer les EXIF confidentiels
 
-* tenter d'afficher les miniature HEIC
+* proposer différentes langues (anglais, allemand, espagnol, portugais, italien)
