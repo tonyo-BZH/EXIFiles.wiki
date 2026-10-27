@@ -80,8 +80,8 @@ Lors de la sélection d'un fichier de la liste, la présentation des métadonné
 <br>
 L'export génère une légende avec la miniature de la photo, son nom et ses coordonnées GPS.
 <br>
-<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/export-gps1.jpg" alt="export-gps1" width="500">
-<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/export-gps2.jpg" alt="export-gps2" width="500">
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/export-gps1.jpg" alt="export-gps1" width="600">
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/export-gps2.jpg" alt="export-gps2" width="600">
 <br>
 
 * Boutons pour ouvrir le lieu dans Google Maps, OpenStreetMap, Esri ou IGN.
@@ -122,10 +122,10 @@ _Si aucun des fichiers de la liste ne contient de coordonnées GPS le tracé du 
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/exporter-pdf.png" alt="exporter-pdf">
 <br>
 <br>
-L'export génère une légende listant chaque photo numérotée et sa miniature.
+L'export génère une légende listant chaque photo numérotée et sa miniature ainsi que son nom, ses coordonnées GPS.
 <br>
-<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/export-parcours.jpg" alt="export-parcours" width="500">
-<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/export-parcours2.jpg" alt="export-parcours2" width="500">
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/export-parcours.jpg" alt="export-parcours" width="600">
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/export-parcours2.jpg" alt="export-parcours2" width="600">
 <br>
 
 # Mode Démo
