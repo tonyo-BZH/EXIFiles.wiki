@@ -75,17 +75,18 @@ Une sélection multiples de plusieurs fichiers est possible.
 
 
 ## Mode parcours
+
+_Si aucun des fichiers de la liste ne contient de coordonnées GPS le tracé du parcours est impossible_  
+
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/parcours-aucun.png" alt="parcours-aucun" width="350">
 <br>
-_Si aucun des fichiers de la liste ne contient de coordonnées GPS le tracé du parcours est impossible_
-<br>
-<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/parcours-aucun.png" alt="parcours-aucun" width="300">
 <br>
 
 * Toutes les photos géolocalisées sur une même carte, reliées dans l’ordre chronologique à vol d'oiseau, avec repères numérotés, affichage de la miniature au survol, distance à vol d'oiseau et période entre la 1ère et la dernière photo.
 <br>
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/apercu-parcours.png" alt="apercu-parcours" width="650">>
 <br>
-
+<br>
 
 * Copie du parcours en GPX.
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/copier-gpx.png" alt="copier-gpx">
