@@ -10,7 +10,7 @@
   * [Indicateurs](fonctionnalités#indicateurs)
 * [Tuto vidéo](tuto)
 * [Limites et contraintes connues](limites)
-* [Liste des bibliothèques tierces utilisées](bibliothèques-tierces)
+* [Bibliothèques tierces utilisées](bibliothèques-tierces)
 * [En prévision...](prévision...)
 * [Pourquoi ce nom ?](origine)
 * [Confidentialité](confidentialité)
