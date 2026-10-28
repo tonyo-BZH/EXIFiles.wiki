@@ -1,4 +1,5 @@
-Historique des mises à jour - téléchargement de l'appli sur la page des [release](https://github.com/tonyo-BZH/EXIFiles/releases)  
+Historique des mises à jour - ![logo](https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/logos/icone.png)  
+téléchargement de l'appli sur la page des [release](https://github.com/tonyo-BZH/EXIFiles/releases)  
 ***
 
 
