@@ -8,7 +8,7 @@
   * [Mode Démo](fonctionnalités#mode-démo)
   * [Personnalisation de l'affichage](fonctionnalités#personnalisation-de-laffichage)
   * [Indicateurs](fonctionnalités#indicateurs)
-* [Tuto vidéo](tuto)
+* [Tuto](tuto)
 * [Limites et contraintes connues](limites)
 * [Bibliothèques tierces utilisées](bibliothèques-tierces)
 * [En prévision...](prévision...)
