@@ -1,7 +1,7 @@
 # EXIFiles Wiki
 
 
-<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/logos/titre.png" alt="logo" width="500">  
+<img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/logos/titre-noir.jpg" alt="logo" width="500">  
 
 
 EXIFiles est un fichier HTML unique qui fonctionne en local dans votre navigateur :
