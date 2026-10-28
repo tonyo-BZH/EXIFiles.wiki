@@ -23,5 +23,5 @@ Un simple navigateur suffit pour utiliser cette application, qui n'est qu'une si
 * Un navigateur récent (Firefox, Chrome, Edge, ou Safari).
 * Internet n’est nécessaire que pour les fonds de carte et les liens « Ouvrir dans… ».
 * Les miniatures des photos HEIC ne s’affichent que dans Safari, mais leurs métadonnées restent lisibles dans tous les navigateurs.
-* Le fichier `EXIFiles.html` pèse moins de 1.5Mo mais nécessite de fonctionner dans un navigateur, il est donc conseillé d'avoir 100Mo de disponible en mémoire vive (RAM)
+* Le fichier `EXIFiles.html` pèse moins de 1.5Mo mais nécessite de fonctionner dans un navigateur, une fois votre navigateur lancé votre PC doit avoir 10Mo de mémoire vice (RAM) de libre + la quantité égale à la somme des fichiers que vous voulez importer.
 * L'appli est développée principalement pour une utilisation sur ordinateur, mais fonctionne également sur smartphone, la procédure de décompression et d'ouverture du .html dans un navigateur est simplement plus complexe.
