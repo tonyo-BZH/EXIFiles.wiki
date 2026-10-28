@@ -1,6 +1,20 @@
 Historique des mises à jour - téléchargement de l'appli sur la page des [release](https://github.com/tonyo-BZH/EXIFiles/releases)  
 ***
 
+
+**Version 1.4 :**  
+_28/10/2026_
+* Ajout de liens concernant l'appli en bas de page.
+
+***
+
+**Version 1.3 :**  
+_27/10/2026_
+* Amélioration de le recherche de mise à jour.
+* Optimisation du code.
+
+***
+
 **Version 1.2 :**  
 _27/10/2026_
 * Ajout de la vérification d'un mode "Démo" qui charge automatiquement le parcours avec 5 photos.
