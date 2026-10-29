@@ -5,6 +5,12 @@ Téléchargement de l'appli sur la page des [release](https://github.com/tonyo-B
 ***
 
 
+**Version 1.5 :**  
+_29/10/2026_
+* Nouveaux visuels : logo, bandeau...
+
+***
+
 **Version 1.4 :**  
 _28/10/2026_
 * Ajout de liens concernant l'appli en bas de page.
