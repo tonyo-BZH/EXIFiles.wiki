@@ -161,8 +161,14 @@ La fonction "Mettre ces coordonnées en métadonnées" est très pratique pour r
 
 
 . Modification en lot : on applique les modifications à tous les fichiers chargés dans la liste.
+Le bouton "Modifier en lot" permet d’appliquer l'ajout ou la modification de données à plusieurs fichiers à la fois.
+Les champs « ******* » conservent les valeurs existantes dans les fichiers respectifs. la gomme sert à supprimer les éventuelles données existantes des champs correspondants. Vos saisies remplaceront également les éventuelles données existantes des champs correspondants.
+Les modifications apparaissent alors en rouge. Il faut cliquer sur "Enregistrer" pour sauvegarder les nouvelles données EXIF dans des fichiers "clones" (l'application ne modifiera jamais vos fichiers originaux), une fenêtre apparait pour vous laisser décider de la destination des nouveaux fichiers et le suffixe "_modif" sera ajouté à leur nom. Les fichiers "clones" seront regroupés dans un **fichier compressé .zip** au moment de l'enregistrement.
+
+
 
 . Fonction "Confidentialité".
+Ce bouton (disponible en modification individuelle ET en modification en lot) permet de supprimer par sélection rapide des données qui peuvent être confidentielles ou sensibles.
 
 <br>
 
