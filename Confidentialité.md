@@ -1,6 +1,8 @@
 
 * Vos fichiers ne sont jamais envoyés sur Internet.
 
+* Vos fichiers originaux ne sont jamais modifiés, lors d'une modification de métadonnée en mode "Edition" une copie est générée pour être enregistrée sur votre appareil.
+
 * Tout est traité localement dans le navigateur.
 
 * Les images utilisées dans le mode "Démo" sont déjà intégrées au fichier HTML. Ces images ne montrent pas de personnes réelles, elles sont générées par IA  _(Chat GPT version free)_.
