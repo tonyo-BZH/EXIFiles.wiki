@@ -147,6 +147,26 @@ L'export génère une légende listant chaque photo numérotée et sa miniature 
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/demo.png" alt="demo" width="120">
 <br>
 
+# Mode Edition
+* Ce mode, disponible à partir de la version 2.0, permet de modifier les métadonnées EXIF des images.
+_-dans la version 2.0 il est possible de modifier uniquement les données EXIF des images JPEG dont les extensions sont : .jpg, .jpeg._
+
+Pour activer le mode "édition" il faut utiliser le sélecteur de mode accessible en bas de page à droite. Une fenêtre de confirmation apparaitra.
+
+De nouvelles fonctionnalités seront alors disponibles :
+ 
+. Modification individuelle d'un ou plusieurs champs du fichier sélectionné.
+Seules les informations des onglets en jaune peuvent être modifiées, les modifications apparaissent alors en rouge. Il faut cliquer sur "Enregistrer" pour sauvegarder les nouvelles données EXIF dans un fichier "clone" (l'application ne modifiera jamais vos fichiers originaux), une fenêtre apparait pour vous laisser décider de la destination du nouveau fichier et le suffixe "_modif" sera ajouté à son nom.
+La fonction "Mettre ces coordonnées en métadonnées" est très pratique pour remplir automatiquement les champs des coordonnées GPS (latitude et longitude) à partir de la position visée dans la map. si le fichier comporte déja des coordonnées elles seront repérées dans la carte par un cercle rouge, mais il vous est possible de déplacer la carte pour utiliser le "viseur" central et appliquer cette nouvelle position à la place de celle existante.
+
+
+. Modification en lot : on applique les modifications à tous les fichiers chargés dans la liste.
+
+. Fonction "Confidentialité".
+
+<br>
+
+
 
 # Personnalisation de l'affichage
 * Thèmes clair et sombre
