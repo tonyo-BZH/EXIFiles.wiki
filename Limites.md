@@ -13,3 +13,11 @@
 * Téléchargement des exports (JPG, PDF) : sous iOS, il passe parfois par une confirmation ou s’ouvre dans un onglet au lieu d’aller dans le dossier de téléchargements.
 
 * Les miniatures des photos HEIC ne s’affichent que dans Safari, mais leurs métadonnées restent lisibles dans les autres navigateurs. Les miniatures ne peuvent s'afficher que si votre navigateur est capables de les afficher, l'application ne contient pas de convertisseur de format.
+
+-----------------------------------
+
+### > En mode "Edition" à partir de la version 2.0 :
+
+* Les modifications des métadonnées ne peuvent se faire que sur des fichiers "image" JPEG avec les extensions .jpg & .jpeg
+
+* Le navigateur Google Chrome refuse d'enregistrer les fichiers modifiés à certains endroits, tels que : le Bureau, le dossier "Documents"... dans ce cas un message le signal et l'appli vous propose de choisir une nouvelle destination d'enregistrement.
