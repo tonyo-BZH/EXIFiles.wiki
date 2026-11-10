@@ -5,6 +5,12 @@ Téléchargement de l'appli sur la page des [release](https://github.com/tonyo-B
 ***
 
 
+**Version 20. :**  
+_10/11/2026_
+* Ajout du mode "Edition" permettant de modifier les métadonnées EXIF des fichiers de type Image JPEG avec les extensions .jpg et .jpeg
+
+***
+
 **Version 1.5 :**  
 _29/10/2026_
 * Nouveaux visuels : logo, bandeau...
