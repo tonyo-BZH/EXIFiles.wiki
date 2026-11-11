@@ -6,6 +6,7 @@
   * [Onglet GPS](fonctionnalités#onglet-gps)
   * [Mode parcours](fonctionnalités#mode-parcours)
   * [Mode Démo](fonctionnalités#mode-démo)
+  * [Mode Edition](fonctionnalités#mode-edition)
   * [Personnalisation de l'affichage](fonctionnalités#personnalisation-de-laffichage)
   * [Indicateurs](fonctionnalités#indicateurs)
 * [Tuto](tuto)
