@@ -1,8 +1,8 @@
 Quelques idées pour les prochaines versions : 
 
-Version 2 en préparation :
-* Mode EDITION pour modifier/compléter/supprimer des métadonnées. [format modifiable : JPEG]
-ajouter un bouton rapide : supprimer les EXIF confidentiels
+Version 3 en préparation :
+* Le mode EDITION permettra de modifier les métadonnées d'autres formats que le JPEG (tests en cours...)
+
 
 * ...des idées : contactez moi  ;-)
 
