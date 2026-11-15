@@ -4,8 +4,8 @@ Historique des mises à jour.
 Téléchargement de l'appli sur la page des [release](https://github.com/tonyo-BZH/EXIFiles/releases)  
 ***
 
-**Version 2.1 : en préparation...**  
-_14/11/2026_
+**Version 2.1 :**  
+_15/11/2026_
 * En mode "Édition" lorsque l'on modifie la longitude ou la latitude la carte se positionne sur ces nouvelles coordonnées
 * Ajout d'un bouton "Annuler tout" qui annule les modifications en cours non encore enregistrées (cela réinitialise les champs aux valeurs du fichier d'origine.
 * Ajout d'un bouton "Enlever le parcours" : il est maintenant possible de supprimer la zone d'affichage de l’itinéraire des fichiers.
