@@ -1,7 +1,7 @@
 Quelques idées pour les prochaines versions : 
 
-Version 3 en préparation :
-* Le mode EDITION permettra de modifier les métadonnées d'autres formats que le JPEG (tests en cours...)
+Version en préparation :
+* Le mode EDITION permettra de modifier également les EXIF des images .png et .WebP  (tests en cours...)
 
 
 * ...des idées : contactez moi  ;-)
