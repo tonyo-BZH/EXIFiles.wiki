@@ -177,7 +177,6 @@ Le bouton "Modifier en lot" permet d’appliquer l'ajout ou la modification de d
 <br>
 
 Les champs « ******* » conservent les valeurs existantes dans les fichiers respectifs. la gomme sert à supprimer les éventuelles données existantes des champs correspondants. Vos saisies remplaceront également les éventuelles données existantes des champs correspondants.
-<br>
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/edition/modif_lot_onglets.png" alt="modif-lot-onglet">
 <br>
 Les modifications apparaissent alors en rouge. Il faut cliquer sur "Enregistrer" pour sauvegarder les nouvelles données EXIF dans des fichiers "clones" (l'application ne modifiera jamais vos fichiers originaux), une fenêtre apparait pour vous laisser décider de la destination des nouveaux fichiers et le suffixe "_modif" sera ajouté à leur nom. Les fichiers "clones" seront regroupés dans un **fichier compressé .zip** au moment de l'enregistrement.
@@ -186,20 +185,17 @@ Les modifications apparaissent alors en rouge. Il faut cliquer sur "Enregistrer"
 
 * Fonction "Confidentialité".
 Ce bouton (disponible en modification individuelle ET en modification en lot) permet de supprimer par sélection rapide des données qui peuvent être confidentielles ou sensibles. La suppression prendra effet après l'appui sur le bouton "Enregistrer".
-<br>
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/edition/confidentialite.png" alt="confidentialité">
 <br>
 
 * Fonction "Supprimer tout les EXIF".
 Ce bouton (disponible en modification individuelle ET en modification en lot) permet de supprimer toutes les informations EXIF qu'il est possible de supprimer. La suppression prendra effet après l'appui sur le bouton "Enregistrer".
-<br>
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/edition/suppr.png" alt="suppr-exif">
 <br>
 
 
 * Fonction "Annuler tout".
 Ce bouton (disponible en modification individuelle ET en modification en lot) permet d'annuler les modifications non encore enregistrées. Les données dont alors réinitialisées à leur valeur initiale.
-<br>
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/edition/reinit.png" alt="Annuler">
 <br>
 
