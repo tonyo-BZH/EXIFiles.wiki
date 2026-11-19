@@ -158,19 +158,19 @@ Pour activer le mode "édition" il faut utiliser le sélecteur de mode accessibl
 
 De nouvelles fonctionnalités seront alors disponibles :
  
-. Modification individuelle d'un ou plusieurs champs du fichier sélectionné.
+* Modification individuelle d'un ou plusieurs champs du fichier sélectionné.
 Seules les informations des onglets en jaune peuvent être modifiées, les modifications apparaissent alors en rouge. 
 
 
 Il faut cliquer sur "Enregistrer" pour sauvegarder les nouvelles données EXIF dans un fichier "clone" (l'application ne modifiera jamais vos fichiers originaux), une fenêtre apparait pour vous laisser décider de la destination du nouveau fichier et le suffixe "_modif" sera ajouté à son nom.
 
 
-La fonction "Mettre ces coordonnées en métadonnées" est très pratique pour remplir automatiquement les champs des coordonnées GPS (latitude et longitude) à partir de la position visée dans la map. Si le fichier comporte déja des coordonnées elles seront repérées dans la carte par un cercle rouge, mais il vous est possible de déplacer la carte pour utiliser le "viseur" central et appliquer cette nouvelle position à la place de celle existante.
+* La fonction "Mettre ces coordonnées en métadonnées" est très pratique pour remplir automatiquement les champs des coordonnées GPS (latitude et longitude) à partir de la position visée dans la map. Si le fichier comporte déja des coordonnées elles seront repérées dans la carte par un cercle rouge, mais il vous est possible de déplacer la carte pour utiliser le "viseur" central et appliquer cette nouvelle position à la place de celle existante.
 <br>
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/edition/add_gps.png" alt="mode-edition">
 <br>
 
-. Modification en lot : on applique les modifications à tous les fichiers chargés dans la liste.
+* Modification en lot : on applique les modifications à tous les fichiers chargés dans la liste.
 Le bouton "Modifier en lot" permet d’appliquer l'ajout ou la modification de données à plusieurs fichiers à la fois.
 <br>
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/edition/modif_lot.png" alt="modif-lot">
@@ -184,20 +184,20 @@ Les modifications apparaissent alors en rouge. Il faut cliquer sur "Enregistrer"
 
 
 
-. Fonction "Confidentialité".
+* Fonction "Confidentialité".
 Ce bouton (disponible en modification individuelle ET en modification en lot) permet de supprimer par sélection rapide des données qui peuvent être confidentielles ou sensibles. La suppression prendra effet après l'appui sur le bouton "Enregistrer".
 <br>
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/edition/confidentialite.png" alt="confidentialité">
 <br>
 
-. Fonction "Supprimer tout les EXIF".
+* Fonction "Supprimer tout les EXIF".
 Ce bouton (disponible en modification individuelle ET en modification en lot) permet de supprimer toutes les informations EXIF qu'il est possible de supprimer. La suppression prendra effet après l'appui sur le bouton "Enregistrer".
 <br>
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/edition/suppr.png" alt="suppr-exif">
 <br>
 
 
-. Fonction "Annuler tout".
+* Fonction "Annuler tout".
 Ce bouton (disponible en modification individuelle ET en modification en lot) permet d'annuler les modifications non encore enregistrées. Les données dont alors réinitialisées à leur valeur initiale.
 <br>
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/edition/reinit.png" alt="Annuler">
