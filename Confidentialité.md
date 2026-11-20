@@ -5,7 +5,7 @@
 
 * Tout est traité localement dans le navigateur.
 
-* Les images utilisées dans le mode "Démo" sont déjà intégrées au fichier HTML. Ces images ne montrent pas de personnes réelles, elles sont générées par IA  _(Chat GPT version free)_.
+* Les images utilisées dans le mode "Démo" sont déjà intégrées au fichier HTML. Ces images ne montrent pas de personnes réelles, elles ont été générées par IA  _(Chat GPT version free)_.
 
 * Seuls les fonds de carte sont téléchargés, et leurs serveurs reçoivent la zone affichée.
 
