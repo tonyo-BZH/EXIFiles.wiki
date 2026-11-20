@@ -195,7 +195,7 @@ Ce bouton (disponible en modification individuelle ET en modification en lot) pe
 
 
 * Fonction "Annuler tout".
-Ce bouton (disponible en modification individuelle ET en modification en lot) permet d'annuler les modifications non encore enregistrées. Les données dont alors réinitialisées à leur valeur initiale.
+Ce bouton (disponible en modification individuelle ET en modification en lot) permet d'annuler les modifications non encore enregistrées. Les données sont alors réinitialisées à leur valeur initiale.
 <img src="https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/tuto_wiki/edition/reinit.png" alt="Annuler">
 <br>
 
