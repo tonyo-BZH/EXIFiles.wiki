@@ -6,7 +6,7 @@ Téléchargement de l'appli sur la page des [release](https://github.com/tonyo-B
 
 **Version 2.2 :**  
 _22/11/2026_
-* Modification possible des EXIF sur les fichiers .JFIF
+* Modification possible des EXIF sur des formats supplémentaires de fichiers .PNG, .WebP et .JFIF
 
 ***
 
