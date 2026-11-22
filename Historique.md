@@ -8,6 +8,8 @@ Téléchargement de l'appli sur la page des [release](https://github.com/tonyo-B
 _22/11/2026_
 * Modification possible des EXIF sur les fichiers .JFIF
 
+***
+
 **Version 2.1 :**  
 _15/11/2026_
 * En mode "Édition" lorsque l'on modifie la longitude ou la latitude la carte se positionne sur ces nouvelles coordonnées.
