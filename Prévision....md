@@ -1,7 +1,7 @@
 Quelques idées pour les prochaines versions : 
 
 Version en préparation :
-* Le mode EDITION permettra de modifier également les EXIF des images .png et .WebP  (tests en cours...)
+* Le mode EDITION permettra de modifier les EXIF des images d'autres formats (tests en cours... sur les xjp)
 
 
 * ...des idées : contactez moi  ;-)
