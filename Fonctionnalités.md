@@ -148,8 +148,8 @@ L'export génère une légende listant chaque photo numérotée et sa miniature 
 <br>
 
 # Mode Edition
-* Ce mode, disponible à partir de la version 2.0, permet de modifier les métadonnées EXIF des images.
-_-dans la version 2.0 il est possible de modifier uniquement les données EXIF des images. Pour le moment il est possible de modifier les fichiers JPEG, PNG, WebP dont les extensions sont : .jpg, .jpeg., .jfif, .png, .webp_
+* Ce mode, disponible à partir de la version 2.0, permet de modifier les métadonnées EXIF de certaines images.
+_Pour le moment il est possible de modifier les fichiers JPEG, PNG, WebP dont les extensions sont : .jpg, .jpeg., .jfif, .png, .webp_
 
 Pour activer le mode "édition" il faut utiliser le sélecteur de mode accessible en bas de page à droite. Une fenêtre de confirmation apparaitra.
 <br>
