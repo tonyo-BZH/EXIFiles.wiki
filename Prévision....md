@@ -1,7 +1,7 @@
 Quelques idées pour les prochaines versions : 
 
 Version en préparation :
-* Le mode EDITION permettra de modifier les EXIF des images d'autres formats (tests en cours... sur les xjp)
+* Le mode EDITION permettra de modifier les EXIF des images d'autres formats (tests en cours... sur les .jxl)
 
 
 * ...des idées : contactez moi  ;-)
