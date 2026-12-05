@@ -39,7 +39,7 @@ _28/10/2026_
 
 **Version 1.3 :**  
 _27/10/2026_
-* Amélioration de le recherche de mise à jour.
+* Amélioration de la recherche de mise à jour.
 * Optimisation du code.
 
 ***
