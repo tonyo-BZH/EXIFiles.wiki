@@ -9,7 +9,7 @@
   * [Mode Edition](fonctionnalités#mode-edition)
   * [Personnalisation de l'affichage](fonctionnalités#personnalisation-de-laffichage)
   * [Indicateurs](fonctionnalités#indicateurs)
-* [Liste des fichiers et extensions pris en charge](Fichiers)
+* [Liste des fichiers pris en charge](Fichiers)
 * [Tuto](tuto)
 * [Limites et contraintes connues](limites)
 * [Bibliothèques tierces utilisées](bibliothèques-tierces)
