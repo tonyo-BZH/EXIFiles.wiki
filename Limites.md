@@ -1,3 +1,4 @@
+
 * L'application n'est proposée qu'en Français, mais la plupart des navigateur propose des traducteur à la volé, il n'est donc pas nécessaire de générer différentes versions de langues.
 
 * Un navigateur ne peut pas lire la vraie date de création d’un fichier : la colonne « Créé le » utilise la date de prise de vue EXIF quand elle existe.
@@ -17,7 +18,5 @@
 -----------------------------------
 
 ### > En mode "Edition" à partir de la version 2.0 :
-
-* Les modifications des métadonnées ne peuvent se faire que sur des fichiers "image" JPEG avec les extensions .jpg & .jpeg
 
 * Le navigateur Google Chrome refuse d'enregistrer les fichiers modifiés à certains endroits, tels que : le Bureau, le dossier "Documents"... dans ce cas un message le signal et l'appli vous propose de choisir une nouvelle destination d'enregistrement.
