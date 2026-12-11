@@ -5,18 +5,18 @@ Cette page indique, pour chaque type de fichier, ce que **EXIFiles** sait **lire
 
 | Type | Famille | Extensions | Métadonnées lues | Métadonnées modifiables |
 |---|---|---|---|---|
-|🖼️| **Photo JPEG** | `.jpg`,<br> `.jpeg`,<br> (`.jfif` en lecture seule) | Image (marque, modèle, auteur, logiciel, orientation…), EXIF (dates, pose, ouverture, ISO, focale, objectif…), GPS (coordonnées, carte, parcours), interopérabilité, miniature intégrée, IPTC, XMP (tous les espaces de noms), profil ICC | **Oui** : voir [Champs modifiables](#champs-modifiables-jpeg-png-webp).<br>**Suppression seulement** : IPTC, XMP, commentaire JPEG, miniature, données constructeur, numéros de série |
+|🖼️| **JPEG** | `.jpg`,<br> `.jpeg`,<br> (`.jfif` en lecture seule) | Image (marque, modèle, auteur, logiciel, orientation…), EXIF (dates, pose, ouverture, ISO, focale, objectif…), GPS (coordonnées, carte, parcours), interopérabilité, miniature intégrée, IPTC, XMP (tous les espaces de noms), profil ICC | **Oui** : voir [Champs modifiables](#champs-modifiables-jpeg-png-webp).<br>**Suppression seulement** : IPTC, XMP, commentaire JPEG, miniature, données constructeur, numéros de série |
 |🖼️| **PNG** | `.png` | Image, EXIF, GPS, XMP, profil ICC, et l'onglet **Textes PNG** : Author, Description, Comment, Title, prompts d'images générées… (y compris les textes compressés) et date de modification `tIME` | **Oui** : les champs EXIF, plus les textes Author, Description, Copyright, Software et Creation Time quand ils existent déjà.<br>**Suppression** : tous les textes, XMP, date `tIME` |
 |🖼️| **WebP** | `.webp` | Image, EXIF, GPS, XMP, profil ICC | **Oui** : les champs EXIF.<br>**Suppression** : XMP |
-|🖼️| **TIFF** | `.tif`, `.tiff` | Image, EXIF, GPS (et XMP, IPTC, ICC s'ils sont présents) | Non |
-|🖼️| **HEIC, HEIF, AVIF** | `.heic`, `.heif`, `.avif` | EXIF, GPS | Non |
-|🖼️| **GIF, BMP** | `.gif`, `.bmp` | Aucune : ces formats ne contiennent pas de bloc EXIF (onglet Général et miniature seulement) | Non |
+|🖼️| **TIFF** | `.tif`,<br> `.tiff` | Image, EXIF, GPS (et XMP, IPTC, ICC s'ils sont présents) | Non |
+|🖼️| **HEIC,<br> HEIF,<br> AVIF** | `.heic`,<br> `.heif`,<br> `.avif` | EXIF, GPS | Non |
+|🖼️| **GIF,<br> BMP** | `.gif`,<br> `.bmp` | Aucune : ces formats ne contiennent pas de bloc EXIF (onglet Général et miniature seulement) | Non |
 |🎵| **MP3** | `.mp3` | Balises ID3 (titre, artiste, album, année, piste, genre, commentaire, paroles, pochette, frames) et informations techniques : version MPEG, couche, durée, fréquence, canaux, débit, VBR, encodeur | Non |
-|🎵| **M4A, MP4** | `.m4a`, `.mp4` | Balises iTunes (titre, artiste, album, année, genre, piste, pochette…) et informations techniques : codec (AAC, ALAC…), durée, fréquence, canaux, débit ; pour une vidéo : codec et résolution | Non |
+|🎵| **M4A,<br> MP4** | `.m4a`,<br> `.mp4` | Balises iTunes (titre, artiste, album, année, genre, piste, pochette…) et informations techniques : codec (AAC, ALAC…), durée, fréquence, canaux, débit ; pour une vidéo : codec et résolution | Non |
 |🎵| **FLAC** | `.flac` | Tous les champs Vorbis, pochette et informations techniques (fréquence, canaux, profondeur, durée) | Non |
-|🎵| **Ogg, Opus** | `.ogg`, `.oga`, `.opus` | Tous les champs Vorbis, pochette intégrée et informations techniques | Non |
+|🎵| **Ogg,<br> Opus** | `.ogg`,<br> `.oga`,<br> `.opus` | Tous les champs Vorbis, pochette intégrée et informations techniques | Non |
 |🎵| **WAV** | `.wav` | `LIST INFO` (titre, artiste, album, date, genre, commentaire, copyright, logiciel…), `bext`, ID3, iXML et informations techniques | Non |
-|🎵| **AIFF** | `.aif`, `.aiff` | Titre, auteur, copyright, annotation, ID3 et informations techniques | Non |
+|🎵| **AIFF** | `.aif`,<br> `.aiff` | Titre, auteur, copyright, annotation, ID3 et informations techniques | Non |
 |🎵| **WMA** | `.wma` | Titre, auteur, copyright, description, champs étendus (album, genre, année, piste, compositeur…), pochette et informations techniques | Non |
 |📄| **Autres fichiers** | PDF, documents Office, texte, vidéos… | Onglet Général seulement : nom, chemin, extension, type, taille, date de modification (et durée ou résolution des vidéos lisibles par le navigateur) | Non |
 
