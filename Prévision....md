@@ -1,7 +1,7 @@
 Quelques idées pour les prochaines versions : 
 
 Version en préparation :
-* Le mode EDITION permettra de modifier les EXIF des images d'autres formats (tests en cours... sur les .jxl)
+* Le mode EDITION permettra de lire et de modifier des métadonnées d'autres types de fichiers (tests en cours sur des fichiers audios : mp3, flac, wma, ...)
 
 
 * ...des idées : contactez moi  ;-)
