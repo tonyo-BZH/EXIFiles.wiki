@@ -6,7 +6,7 @@
 
 EXIFiles est un fichier HTML unique qui fonctionne en local dans votre navigateur :
 Pas d’installation, pas de serveur, pas de compte.
-Déposez des fichiers ou un dossier entier : EXIFiles liste leurs métadonnées et utilise les coordonnées GPS _(si disponible)_ pour géolocaliser et tracer un parcours sur une carte. Depuis la version 2.0 il est possible de modifier les EXIF des images JPEG.
+Déposez des fichiers ou un dossier entier : EXIFiles liste leurs métadonnées et utilise les coordonnées GPS _(si disponible)_ pour géolocaliser et tracer un parcours sur une carte. Depuis la version 2.0 il est possible de modifier les métadonnées de certains fichiers.
 
 Un simple navigateur suffit pour utiliser cette application, qui n'est qu'une simple page web en HTML et JS.
 
