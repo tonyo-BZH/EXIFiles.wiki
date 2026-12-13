@@ -2,6 +2,7 @@ Quelques idées pour les prochaines versions :
 
 Version en préparation :
 * Le mode EDITION permettra de lire et de modifier des métadonnées d'autres types de fichiers (tests en cours sur des fichiers audios : mp3, flac, wma, ...)
+* Ajout d'un bouton géolocalisation de ma position actuelle pour centrer la carte sur cette position, permettra ensuite d'affecter ces nouvelles coordonnées dans les métadonnées GPS.
 
 
 * ...des idées : contactez moi  ;-)
