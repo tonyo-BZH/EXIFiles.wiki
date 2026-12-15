@@ -4,6 +4,15 @@ Historique des mises à jour.
 Téléchargement de l'appli sur la page des [release](https://github.com/tonyo-BZH/EXIFiles/releases)  
 ***
 
+
+**Version 3.0 :**  
+_15/12/2026_
+* Lecture des métadonnées sur certains fichiers audios et vidéos ([liste disponible ici](https://github.com/tonyo-BZH/EXIFiles/wiki/Fichiers)).
+* Modification possible des métadonnées sur certains fichiers audios et vidéos ([liste disponible ici](https://github.com/tonyo-BZH/EXIFiles/wiki/Fichiers)).
+
+***
+
+
 **Version 2.2 :**  
 _22/11/2026_
 * Modification possible des EXIF sur des formats supplémentaires de fichiers .PNG, .WebP et .JFIF
