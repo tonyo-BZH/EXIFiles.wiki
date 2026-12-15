@@ -155,5 +155,5 @@ La lecture des métadonnées ne dépend pas des formats que le navigateur sait j
 - **Télémétrie** : les données de position enregistrées image par image par certaines caméras (GoPro, DJI, caméras embarquées) ne sont pas lues.
 - **Miniatures de vidéo** : elles dépendent des codecs du navigateur ; l'HEVC (H.265) des iPhone, par exemple, n'est pas lu par tous les navigateurs.
 - **Navigateurs** : l'enregistrement dans le dossier de votre choix utilise les fenêtres d'enregistrement de Chrome et Edge ; les autres navigateurs téléchargent les copies. Chrome refuse certains dossiers système (Bureau, Documents, Téléchargements).
-- **HEIC** : la lecture repose sur la bibliothèque de lecture EXIF ; elle n'a pas été vérifiée sur des fichiers réels.
+- **HEIC** : la lecture repose sur la bibliothèque de lecture EXIF.
 
