@@ -22,11 +22,13 @@ Cette page indique, pour chaque type de fichier, ce que **EXIFiles** sait **lire
 
 ## Règles de l'écriture
 
-- Les modifications sont **toujours enregistrées dans une copie** nommée `nom_modif.ext` (par exemple `photo_modif.jpg`). Le fichier d'origine n'est jamais modifié.
-- La **modification en lot** applique les mêmes changements à plusieurs fichiers ; les copies sont écrites dans un dossier choisi, ou réunies dans une archive ZIP selon le navigateur.
-- Le **mode Édition** s'active avec l'interrupteur « Visualisation / Édition » en bas de page ; seuls les JPEG, PNG et WebP sont modifiables.
+- Les modifications sont **toujours enregistrées dans une copie** nommée `nom_modif.ext` (par exemple `photo_modif.jpg`, `morceau_modif.mp3` ou `film_modif.mp4`). Le fichier d'origine n'est jamais modifié.
+- Le **mode Édition** s'active avec l'interrupteur « Visualisation / Édition » en bas de page. Il s'applique aux photos JPEG, PNG et WebP, aux fichiers audio MP3, FLAC, Ogg, Opus, M4A, WAV, AIFF et WMA, et aux vidéos MP4, MOV, M4V et 3GP.
+- Le **son** et l'**image** ne sont jamais recompressés : seules les métadonnées changent. L'enregistrement d'une copie de vidéo recopie le fichier, sans le charger entièrement en mémoire.
+- La **modification en lot** ne concerne que les **photos**. Pour éviter des archives ZIP trop lourdes, le bouton « Modifier en lot » est **grisé dès que la liste contient un fichier audio ou vidéo** ; retirez-les de la liste pour l'utiliser.
+- Pendant la modification en lot, l'**ajout de fichiers est impossible** (boutons « Fichiers » et « Dossier », zone de dépôt et démonstration sont grisés) : quittez d'abord ce mode.
 
-## Champs modifiables (JPEG, PNG, WebP)
+## Champs modifiables des images (JPEG, PNG, WebP)
 
 | Champ | Contenu |
 |---|---|
@@ -50,9 +52,55 @@ Cette page indique, pour chaque type de fichier, ce que **EXIFiles** sait **lire
 
 Pour les PNG, les champs Auteur, Description, Copyright, Logiciel et Date de prise de vue sont aussi reportés dans les textes `Author`, `Description`, `Copyright`, `Software` et `Creation Time` lorsque ces textes existent déjà dans le fichier, afin d'éviter deux valeurs contradictoires.
 
-## Confidentialité et « Tout supprimer »
+## Champs modifiables des fichiers audio
 
-Le bouton **Confidentialité** permet de supprimer par groupes les informations sensibles :
+| Champ | Contenu |
+|---|---|
+| Titre | texte libre |
+| Artiste | texte libre |
+| Album | texte libre |
+| Artiste de l'album | texte libre |
+| Date / année | exemples : `2024` ou `2024-05-12` |
+| Piste | exemples : `3` ou `3/12` |
+| Disque | exemples : `1` ou `1/2` |
+| Genre | texte libre |
+| Compositeur | texte libre |
+| Commentaire | texte sur plusieurs lignes |
+| Paroles | texte sur plusieurs lignes |
+| Copyright | texte libre |
+| Éditeur / label | texte libre (indisponible pour M4A et MP4) |
+| BPM | nombre |
+| **Pochette** | image JPEG ou PNG à choisir sur l'ordinateur (les autres images sont converties en JPEG), ou suppression |
+
+- Un champ **vidé** est **supprimé** du fichier. Un champ **non modifié** est laissé tel quel, ainsi que toutes les balises que l'application ne propose pas de modifier.
+- **Détails par format** :
+  - **MP3** : la version d'ID3v2 du fichier (2.3 ou 2.4) est conservée ; un fichier sans balise reçoit une balise ID3v2.3.
+  - **WAV et AIFF** : les champs que le format prévoit nativement (titre, artiste, album, date, piste, genre, commentaire, copyright pour le WAV ; titre, artiste, copyright, commentaire pour l'AIFF) sont écrits dans les blocs natifs ; les autres champs et la pochette sont écrits dans un bloc ID3 ajouté au fichier.
+  - **Ogg** : seuls les fichiers Ogg Vorbis et Opus sont modifiables (pas Ogg FLAC ni Speex).
+  - **WMA** : la pochette est limitée à 64 Ko par le format ; une image plus grosse est réduite automatiquement.
+
+## Champs modifiables des vidéos
+
+| Champ | Contenu |
+|---|---|
+| Titre | texte libre |
+| Description / commentaire | texte libre |
+| Auteur / artiste | texte libre |
+| Copyright | texte libre |
+| Logiciel | texte libre |
+| Marque de l'appareil | texte libre |
+| Modèle de l'appareil | texte libre |
+| Date de création | exemple : `2026-07-15 09:25:01` (heure locale) |
+| Latitude, longitude (degrés décimaux), altitude (m) | de -90 à 90, de -180 à 180, nombre |
+
+- La **date de création** est écrite dans l'en-tête du fichier (film et pistes) et dans les balises de date déjà présentes (QuickTime avec fuseau horaire, `creation_time`). L'heure saisie est l'heure locale de votre ordinateur ; le fichier la mémorise en heure universelle.
+- La **position GPS** est écrite dans toutes les formes déjà présentes dans le fichier (balise Android `©xyz`, boîte 3GP `loci`, clé QuickTime `ISO 6709`). Si le fichier n'en contient aucune, une balise `©xyz` est créée.
+- Le bouton **Confidentialité** propose : position GPS, dates, appareil (marque, modèle, logiciel), auteur et copyright, titre et description. **Tout supprimer** retire en plus toutes les autres balises et les chapitres ; le son et l'image ne sont pas modifiés.
+- Les **chapitres** sont conservés lors d'une modification (sauf avec « Tout supprimer ») mais ne sont pas éditables.
+
+## Confidentialité et « Tout supprimer » pour les images
+
+Pour les **images**, le bouton **Confidentialité** permet de supprimer par groupes les informations sensibles :
 
 - position GPS (latitude, longitude, altitude, direction…) ;
 - auteur, copyright et propriétaire de l'appareil ;
@@ -66,9 +114,15 @@ Le bouton **Confidentialité** permet de supprimer par groupes les informations 
 - bloc XMP (métadonnées Adobe et autres) ;
 - commentaires et textes intégrés (commentaire JPEG, textes PNG, prompts…).
 
-Le bouton **Tout supprimer** retire toutes les métadonnées qu'il est possible de retirer. L'image elle-même, son orientation et son profil de couleurs sont conservés. La suppression n'est appliquée qu'à la copie enregistrée.
+Le bouton **Tout supprimer** retire toutes les métadonnées qu'il est possible de retirer :
 
-## Informations affichées pour les fichiers audio
+- **images** : l'image elle-même, son orientation et son profil de couleurs sont conservés ;
+- **fichiers audio** : toutes les balises et la pochette sont supprimées ; le son n'est pas modifié ;
+- **vidéos** : toutes les balises, la position, les dates et les chapitres sont supprimés ; l'image et le son ne sont pas modifiés.
+
+Dans tous les cas, la suppression n'est appliquée qu'à la copie enregistrée.
+
+## Informations affichées pour les fichiers audio et vidéo
 
 Pour chaque fichier audio, le détail propose :
 
@@ -76,16 +130,26 @@ Pour chaque fichier audio, le détail propose :
 - **Tags audio** : titre, artiste, album, artiste de l'album, date, piste, disque, genre, compositeur, commentaire, paroles, copyright… et la pochette ;
 - **Tous les champs** : la liste brute des champs d'origine (pour FLAC, Ogg, Opus, WAV, AIFF et WMA).
 
-Dans la liste des fichiers, la colonne **Détails** affiche la durée, la fréquence et les canaux (ou la résolution pour une vidéo), et la **pochette** sert de miniature.
+Pour chaque fichier vidéo, le détail propose :
 
-La lecture des métadonnées audio ne dépend pas des formats que le navigateur sait jouer : un fichier WMA ou AIFF est lu même si le navigateur ne peut pas le lire.
+- **Technique** : format, durée, débit, et une ligne par piste (codec et profil, résolution, images par seconde, rotation, fréquence et canaux de l'audio, sous-titres) ;
+- **Métadonnées** : titre, description, auteur, copyright, logiciel, marque et modèle de l'appareil, date ;
+- **GPS** : coordonnées décimales, altitude et valeur d'origine, avec la **carte** ; les vidéos géolocalisées portent l'icône 🛰️ dans la liste et figurent dans le **parcours** ;
+- **Chapitres** (MP4, MOV, MKV…) et **Tous les champs** (liste brute).
+
+Dans la liste des fichiers, la colonne **Détails** affiche la durée, la fréquence et les canaux (audio) ou la durée et la résolution (vidéo). La **pochette** d'un fichier audio, ou la **première image** d'une vidéo, sert de miniature (si le navigateur sait lire cette vidéo).
+
+La lecture des métadonnées ne dépend pas des formats que le navigateur sait jouer : un fichier WMA, AIFF, WMV ou une vidéo HEVC est lu même si le navigateur ne peut pas le lire ; seule sa miniature manquera.
 
 ## Remarques et limites
 
-- **Écriture audio** : pas encore prise en charge ; les fichiers audio sont en lecture seule.
 - **JPEG XL** (`.jxl`), **GIF** et **BMP** : pas de lecture des métadonnées (le GIF et le BMP n'ont pas de bloc EXIF).
 - **Modification d'un JPEG** : certaines étiquettes EXIF rares ou propres au constructeur peuvent ne pas être conservées. La case « Données propres au constructeur » de la fenêtre Confidentialité permet de les retirer volontairement.
 - **WebP** : un WebP « simple » est converti au format étendu lorsqu'on lui ajoute des métadonnées (c'est une obligation du format) ; l'image n'est pas modifiée. Si le bloc EXIF d'un WebP dépasse 64 Ko, seuls l'EXIF et le GPS sont lus (le XMP et le profil ICC sont ignorés).
 - **XMP** : les espaces de noms courants (dc, photoshop, xmp, xmpRights, lr, Iptc4xmpCore) portent des libellés en français ; les autres sont affichés sous la forme `espace:clé`.
-- **Navigateurs** : l'enregistrement dans le dossier de votre choix utilise les fenêtres d'enregistrement de Chrome et Edge ; les autres navigateurs téléchargent les copies. Chrome refuse certains dossiers système (Bureau, Documents, Téléchargements) pour les lots.
+- **Fichiers audio et vidéo** : les fichiers MP4 « fragmentés » (certains enregistrements en direct) ne sont pas modifiables ; les balises APE d'un MP3 ne sont pas touchées. Les vidéos MKV, WebM, AVI et WMV sont en **lecture seule**.
+- **Télémétrie** : les données de position enregistrées image par image par certaines caméras (GoPro, DJI, caméras embarquées) ne sont pas lues.
+- **Miniatures de vidéo** : elles dépendent des codecs du navigateur ; l'HEVC (H.265) des iPhone, par exemple, n'est pas lu par tous les navigateurs.
+- **Navigateurs** : l'enregistrement dans le dossier de votre choix utilise les fenêtres d'enregistrement de Chrome et Edge ; les autres navigateurs téléchargent les copies. Chrome refuse certains dossiers système (Bureau, Documents, Téléchargements).
 - **HEIC** : la lecture repose sur la bibliothèque de lecture EXIF ; elle n'a pas été vérifiée sur des fichiers réels.
+
