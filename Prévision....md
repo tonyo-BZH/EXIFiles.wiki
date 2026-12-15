@@ -1,11 +1,17 @@
-Quelques idées pour les prochaines versions : 
 
-Version en préparation :
-* Le mode EDITION permettra de lire et de modifier des métadonnées d'autres types de fichiers (tests en cours sur des fichiers audios : mp3, flac, wma, ...)
+**Améliorations en préparation :**
+
+* Possibilité d'exporter et importer les métadonnées pour les dupliquer sur d'autres fichiers.
 * Ajout d'un bouton géolocalisation de ma position actuelle pour centrer la carte sur cette position, permettra ensuite d'affecter ces nouvelles coordonnées dans les métadonnées GPS.
+* Possibilité de traduire la page
+* Exporter les métadonnées avec miniature et carte (GPS) au format PDF et JPG.
+* Ajout d’icône pour repérer visuellement les types de fichiers listés (Image, audio, vidéo, document)
+* Ajout d'un document explicatif sur les métadonnées  
 
 
-* ...des idées : contactez moi  ;-)
+
+* ...des idées : contactez moi  ;-)  
+
 
 
 _> info : il est impossible de lire à partir d'un fichier html les métadonnées de fichiers étant sur le web (dans une page web par exemple) à cause de la protection CORS (même avec un proxy la plupart des sites bloquent cette fonctionnalité). La seule solution fiable est de télécharger ces fichiers en local pour les explorer ensuite avec cet utilitaire._
