@@ -20,3 +20,9 @@
 ### > En mode "Edition" à partir de la version 2.0 :
 
 * Le navigateur Google Chrome refuse d'enregistrer les fichiers modifiés à certains endroits, tels que : le Bureau, le dossier "Documents"... dans ce cas un message le signal et l'appli vous propose de choisir une nouvelle destination d'enregistrement.
+
+-----------------------------------
+
+### > En mode "Edition" à partir de la version 3.1 :
+
+* La géolocalisation de votre position actuelle n'est précise que si votre appareil à un capteur GPS, sinon la géolocalisation à partir de votre adresse IP n'est qu'une approximation.
