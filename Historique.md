@@ -5,7 +5,7 @@ Téléchargement de l'appli sur la page des [release](https://github.com/tonyo-B
 ***
 
 **Version 3.1 :**  
-_15/12/2026_
+_21/12/2026_
 * Écriture des métadonnées sur les fichiers JFIF & JPE.
 * Ajout de la géolocalisation de votre position actuelle.
 
