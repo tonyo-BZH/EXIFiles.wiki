@@ -4,6 +4,13 @@ Historique des mises à jour.
 Téléchargement de l'appli sur la page des [release](https://github.com/tonyo-BZH/EXIFiles/releases)  
 ***
 
+**Version 3.1 :**  
+_15/12/2026_
+* Écriture des métadonnées sur les fichiers JFIF & JPE.
+* Ajout de la géolocalisation de votre position actuelle.
+
+***
+
 
 **Version 3.0 :**  
 _15/12/2026_
