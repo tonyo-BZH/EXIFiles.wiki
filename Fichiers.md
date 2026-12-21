@@ -32,6 +32,17 @@ Cette page indique, pour chaque type de fichier, ce que **EXIFiles** sait **lire
 - La **modification en lot** ne concerne que les **photos**. Pour éviter des archives ZIP trop lourdes, le bouton « Modifier en lot » est **grisé dès que la liste contient un fichier audio ou vidéo** ; retirez-les de la liste pour l'utiliser.
 - Pendant la modification en lot, l'**ajout de fichiers est impossible** (boutons « Fichiers » et « Dossier », zone de dépôt et démonstration sont grisés) : quittez d'abord ce mode.
 
+## Se géolocaliser sur la carte
+
+Dans l'onglet **GPS** du mode Édition (photos, vidéos, et modification en lot de photos), le bouton **🎯 Me géolocaliser** centre la carte sur votre position actuelle :
+
+- le navigateur vous demande d'abord l'**autorisation** de vous localiser ;
+- la carte se recentre et affiche un point bleu avec un cercle indiquant la **précision** de la mesure (« précision ± 35 m ») ;
+- les champs latitude et longitude ne sont **pas** remplis automatiquement : ajustez le viseur si besoin, puis cliquez sur « Mettre ces coordonnées en métadonnées » ;
+- si la précision est supérieure à 500 m (ordinateur sans GPS, position déduite de la connexion), un avertissement s'affiche.
+
+La géolocalisation n'est autorisée par les navigateurs que sur une page sécurisée (adresse `https://` ou `localhost`). L'application n'envoie et n'enregistre jamais votre position ; en revanche, pour calculer une position à partir du Wi-Fi, le navigateur peut interroger le service de localisation de son éditeur (Google, Microsoft, Apple…).
+
 ## Champs modifiables des images (JPEG, PNG, WebP)
 
 | Champ | Contenu |
@@ -149,11 +160,11 @@ La lecture des métadonnées ne dépend pas des formats que le navigateur sait j
 
 - **JPEG XL** (`.jxl`), **GIF** et **BMP** : pas de lecture des métadonnées (le GIF et le BMP n'ont pas de bloc EXIF).
 - **Modification d'un JPEG** : certaines étiquettes EXIF rares ou propres au constructeur peuvent ne pas être conservées. La case « Données propres au constructeur » de la fenêtre Confidentialité permet de les retirer volontairement.
+- **JFIF** : les fichiers `.jfif` sont lus et modifiés comme les JPEG ; l'en-tête JFIF est conservé en première position dans la copie.
 - **WebP** : un WebP « simple » est converti au format étendu lorsqu'on lui ajoute des métadonnées (c'est une obligation du format) ; l'image n'est pas modifiée. Si le bloc EXIF d'un WebP dépasse 64 Ko, seuls l'EXIF et le GPS sont lus (le XMP et le profil ICC sont ignorés).
 - **XMP** : les espaces de noms courants (dc, photoshop, xmp, xmpRights, lr, Iptc4xmpCore) portent des libellés en français ; les autres sont affichés sous la forme `espace:clé`.
 - **Fichiers audio et vidéo** : les fichiers MP4 « fragmentés » (certains enregistrements en direct) ne sont pas modifiables ; les balises APE d'un MP3 ne sont pas touchées. Les vidéos MKV, WebM, AVI et WMV sont en **lecture seule**.
 - **Télémétrie** : les données de position enregistrées image par image par certaines caméras (GoPro, DJI, caméras embarquées) ne sont pas lues.
 - **Miniatures de vidéo** : elles dépendent des codecs du navigateur ; l'HEVC (H.265) des iPhone, par exemple, n'est pas lu par tous les navigateurs.
 - **Navigateurs** : l'enregistrement dans le dossier de votre choix utilise les fenêtres d'enregistrement de Chrome et Edge ; les autres navigateurs téléchargent les copies. Chrome refuse certains dossiers système (Bureau, Documents, Téléchargements).
-- **HEIC** : la lecture repose sur la bibliothèque de lecture EXIF.
-
+- **HEIC** : la lecture repose sur la bibliothèque de lecture EXIF ; elle n'a pas été vérifiée sur des fichiers réels.
