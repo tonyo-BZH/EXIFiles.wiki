@@ -14,3 +14,5 @@
 * Les préférences de thème et de police ne sont pas enregistrées ni dans l'ordinateur, ni en ligne.
 
 * Lors de la recherche de mise à jour, le serveur distant de Github connait votre adresse IP.
+
+* Lors de la recherche de votre géolocalisation le navigateur affichera une notification pour accepter ou refuser la géolocalisation.
