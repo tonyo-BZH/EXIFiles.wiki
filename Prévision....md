@@ -1,10 +1,8 @@
 
 **Améliorations en préparation :**
 
-* Possibilité de lire et écrire les métadonnées de 2 nouveaux types de fichiers (.jfif et .jpe) tests en cours...
 
 * Possibilité d'exporter et importer les métadonnées pour les dupliquer sur d'autres fichiers.
-* Ajout d'un bouton géolocalisation de ma position actuelle pour centrer la carte sur cette position, permettra ensuite d'affecter ces nouvelles coordonnées dans les métadonnées GPS.
 * Possibilité de traduire la page
 * Exporter les métadonnées avec miniature et carte (GPS) au format PDF et JPG.
 * Ajout d’icône pour repérer visuellement les types de fichiers listés (Image, audio, vidéo, document)
