@@ -25,4 +25,4 @@
 
 ### > En mode "Edition" à partir de la version 3.1 :
 
-* La géolocalisation de votre position actuelle n'est précise que si votre appareil à un capteur GPS, sinon la géolocalisation à partir de votre adresse IP n'est qu'une approximation.
+* La géolocalisation de votre position actuelle n'est précise que si votre appareil à un capteur GPS, sinon la géolocalisation à partir de votre WIFI n'est qu'une approximation, et la géolocalisation à partir de votre adresse IP n'est souvent pas fiable (selon le Fournisseur d'accès, votre VPN, ...).
