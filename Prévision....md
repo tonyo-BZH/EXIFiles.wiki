@@ -7,6 +7,8 @@
 * Exporter les métadonnées avec miniature et carte (GPS) au format PDF et JPG.
 * Ajout d’icône pour repérer visuellement les types de fichiers listés (Image, audio, vidéo, document)
 * Ajout d'un document explicatif sur les métadonnées  
+* Modification des métadonnées des MKV, PDF, DOCX, ...
+* proposer une version .Exe de l'application (PWA, ou Tauri, ...)
 
 
 
